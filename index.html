@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#211316">
+  <meta name="description" content="Личное приглашение на новогоднее свидание в Петербурге. 31 декабря 2026 года.">
+  <title>До полуночи — новогоднее свидание</title>
+  <link rel="icon" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg class="icon-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 1.8v20.4M1.8 12h20.4M5 5l14 14m0-14L5 19"/><circle cx="12" cy="12" r="3.3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 9c0 4.7-8.8 10-8.8 10s-8.8-5.3-8.8-10a4.5 4.5 0 0 1 8.8-1.4A4.5 4.5 0 0 1 20.8 9Z"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="17" cy="16" rx="3" ry="2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M7.5 3.5v4m9-4v4m-13 3h17M8 15h2m4 0h2"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="m12 2-5 7h3l-5 6h4l-5 5h16l-5-5h4l-5-6h3l-5-7Zm0 18v2"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 10h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6Zm13 1h2a2 2 0 0 1 0 4h-2M7 7c0-1.6 1-2 1-3m4 3c0-1.6 1-2 1-3"/></symbol>
+    <symbol id="i-city" viewBox="0 0 24 24"><path d="M2 20h20M4 20v-8h4v8m0-8 4-7 4 7m0 8v-8h4v8m-8-15V2m-1 18v-5h2v5"/></symbol>
+    <symbol id="i-theatre" viewBox="0 0 24 24"><path d="M5 6v8c0 3 2 5 4 5s4-2 4-5V6c-3 1-5 1-8 0Zm8 2c2 0 4-1 6-2v8c0 3-2 5-4 5h-1m-7-8h.1m3.8 0h.1m-4 4c1.3 1 2.7 1 4 0m4-4h.1"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path d="M5 3v6a3 3 0 0 0 6 0V3M8 3v18m11 0V3c-3 2-4 5-4 9h4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8m-15-2v12h12V9m-8 12v-6h4v6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M5 8a8 8 0 1 1-1 6m1-6V3m0 5h5"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h3c4 0 8 12 12 12h3m-4-4 4 4-4 4M3 18h3c1.5 0 3-1.8 4-3.5m4-5c1.3-2 2.6-3.5 4-3.5h3m-4-4 4 4-4 4"/></symbol>
+  </svg>
+  <header class="top layout">
+    <button class="brand" type="button" data-go="invite" aria-label="До полуночи, к приглашению">
+      <span class="brand-mark"><svg><use href="#i-spark"/></svg></span>
+      <span>До полуночи</span>
+    </button>
+    <button class="music-toggle" id="music-toggle" type="button" aria-expanded="false" aria-controls="soundtrack">
+      <svg class="icon"><use href="#i-note"/></svg><span>Музыка</span>
+    </button>
+  </header>
+
+  <main id="card" class="layout">
+    <section id="invite" class="hero" aria-labelledby="invite-title">
+      <div class="hero-copy">
+        <div class="seal-line" aria-hidden="true"><span></span><svg class="icon"><use href="#i-spark"/></svg><span></span></div>
+        <h1 id="invite-title" tabindex="-1">Новый год<br><em>вдвоём?</em></h1>
+        <p class="hero-question">Пойдёшь со мной на свидание?</p>
+        <p class="hero-note">Я хочу встретить 2027-й с тобой.<br class="desktop-break"> А как пройдёт этот вечер, решим вместе.</p>
+        <div class="invite-actions">
+          <button class="button primary" type="button" data-rsvp="yes"><svg class="icon"><use href="#i-heart"/></svg>Да, пойдём</button>
+          <button class="button quiet" type="button" data-rsvp="later">Давай в другой раз</button>
+        </div>
+      </div>
+      <figure class="scene" id="scene">
+        <div class="scene-window" id="scene-window">
+          <div class="scene-back"></div>
+          <div class="scene-poster"></div>
+          <canvas id="winter-scene" aria-hidden="true"></canvas>
+          <div class="snow" aria-hidden="true"></div>
+          <div class="frame-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <button class="turn" id="turn" type="button" title="Покрутить Бублика" aria-label="Покрутить Бублика" hidden><svg class="icon"><use href="#i-rotate"/></svg></button>
+        </div>
+        <figcaption><span>Бублик на новогоднем дежурстве</span><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></figcaption>
+      </figure>
+    </section>
+
+    <section id="chapter" hidden aria-labelledby="chapter-title"></section>
+    <section id="ending" hidden aria-labelledby="ending-title"></section>
+    <section id="later" class="later" hidden aria-labelledby="later-title">
+      <div class="later-copy reveal">
+        <div class="seal-line" aria-hidden="true"><span></span><svg class="icon"><use href="#i-spark"/></svg><span></span></div>
+        <h1 id="later-title" tabindex="-1">Такого выбора <em>нету.</em></h1>
+        <button class="button quiet" type="button" data-go="invite">К открытке</button>
+      </div>
+      <figure class="scene reveal">
+        <div class="scene-window rider-window" id="rider-window">
+          <div class="scene-back"></div>
+          <div class="scene-poster" role="img" aria-label="Парень в чёрных очках и худи скачет на кабане по заснеженной улице."></div>
+          <canvas aria-hidden="true"></canvas>
+          <div class="snow" aria-hidden="true"></div>
+          <div class="frame-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <button class="turn" type="button" data-replay title="Повторить скачку" aria-label="Повторить скачку" hidden><svg class="icon"><use href="#i-rotate"/></svg></button>
+        </div>
+      </figure>
+    </section>
+
+    <noscript><p class="no-script">31 декабря 2026, Санкт-Петербург. Включи JavaScript, чтобы выбрать маршрут и открыть финальную открытку.</p></noscript>
+  </main>
+
+  <footer class="footer layout">
+    <div><svg class="icon"><use href="#i-calendar"/></svg><time datetime="2026-12-31">31 декабря 2026</time></div>
+    <div><svg class="icon"><use href="#i-pin"/></svg>Санкт-Петербург</div>
+    <div class="footer-end">Встречаем 2027-й <svg class="icon"><use href="#i-spark"/></svg></div>
+  </footer>
+
+  <section class="soundtrack" id="soundtrack" hidden aria-labelledby="music-title">
+    <div class="soundtrack-head">
+      <span class="disc" aria-hidden="true"><svg class="icon"><use href="#i-note"/></svg></span>
+      <div><h2 id="music-title">2DNL</h2><p id="track-title">Heronwater · 2022</p></div>
+      <button class="icon-button" id="music-close" type="button" aria-label="Закрыть музыку"><svg class="icon"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="music-actions">
+      <button class="button primary music-play" type="button" id="music-play">Включить</button>
+      <button class="button quiet" type="button" id="music-next" aria-label="Следующий трек">Дальше</button>
+    </div>
+    <div class="volume">
+      <label for="sound-volume">Громкость</label>
+      <output for="sound-volume" id="sound-volume-label">25%</output>
+      <input id="sound-volume" type="range" min="0" max="100" step="1" value="25">
+    </div>
+    <p id="music-status" role="status"></p>
+    <a class="source" href="https://www.deezer.com/album/368004497" target="_blank" rel="noopener noreferrer">Deezer</a>
+    <a class="source" href="https://music.mts.ru/artist/7883696/albums/22634923" target="_blank" rel="noopener noreferrer">Полный альбом в МТС Музыке</a>
+  </section>
+</body>
+</html>
