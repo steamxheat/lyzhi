@@ -1,0 +1,20 @@
+{
+  "name": "novogodnee-svidanie",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "esbuild engine/scene.js --bundle --format=esm --minify --outfile=dist/scene.js",
+    "test:browser": "node tests/browser.js",
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "standalone": "node scripts/standalone.js"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@fontsource-variable/lora": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.65.2",
+    "three": "^0.187.0"
+  },
+  "private": true
+}
